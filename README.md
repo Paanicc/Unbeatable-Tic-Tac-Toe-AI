@@ -42,6 +42,14 @@ MIN Give Row (0-3) and Collumn(0-2):
 ```
 Enter the row and column integers separated by a space (e.g., `1 2`). The indices are zero-based.
 
+## How to Play & Win
+
+The game is a variant of the classic Tic-Tac-Toe:
+- **Players take turns** placing their marks ('X' for the AI and 'O' for the human player) in the empty spaces (` `) of the 4x3 grid.
+- **Winning Condition**: A player wins by being the first to align **3** of their marks in a continuous row.
+- **Valid Alignments**: A winning line can be formed **horizontally**, **vertically**, or **diagonally** in any of the 8 directions.
+- **Draw**: If the entire board is filled and no player has achieved a 3-in-a-row, the game ends in a draw.
+
 ## Sample Gameplay
 
 ```bash
