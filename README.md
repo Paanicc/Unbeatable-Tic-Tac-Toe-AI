@@ -1,4 +1,4 @@
-# ♟️ Unbeatable Minimax AI: Tic-Tac-Toe Variant
+# ♟️ Unbeatable Tic-Tac-Toe AI
 
 This project features a C program that implements an unbeatable **Minimax** artificial intelligence agent for a modified $4 \times 3$ grid Tic-Tac-Toe game. 
 
@@ -58,33 +58,56 @@ The game is a variant of the classic Tic-Tac-Toe:
 2 | | | |
 3 | | |X|
    0 1 2
-
-MAX played (2, 1)
+MAX played (3, 0)
 
 0 |O| | |
 1 | | | |
-2 | |X| |
-3 | | |X|
+2 | | | |
+3 |X| |X|
    0 1 2
-
 MIN Give Row (0-3) and Collumn(0-2): 1 1
 
 0 |O| | |
 1 | |O| |
-2 | |X| |
-3 | | |X|
+2 | | | |
+3 |X| |X|
    0 1 2
+MAX played (0, 2)
 
+0 |O| |X|
+1 | |O| |
+2 | | | |
+3 |X| |X|
+   0 1 2
+MIN Give Row (0-3) and Collumn(0-2): 2 0
+
+0 |O| |X|
+1 | |O| |
+2 |O| | |
+3 |X| |X|
+   0 1 2
 MAX played (0, 1)
 
-0 |O|X| |
+0 |O|X|X|
 1 | |O| |
-2 | |X| |
-3 | | |X|
+2 |O| | |
+3 |X| |X|
    0 1 2
+MIN Give Row (0-3) and Collumn(0-2): 2 2
 
-MIN Give Row (0-3) and Collumn(0-2):
+0 |O|X|X|
+1 | |O| |
+2 |O| |O|
+3 |X| |X|
+   0 1 2
+MAX played (1, 2)
+
+0 |O|X|X|
+1 | |O|X|
+2 |O| |O|
+3 |X| |X|
+   0 1 2
+   
+MAX wins!
 ```
 
----
-*For further architectural analysis, experiment findings, and algorithm comparisons, please refer to the attached `Report.pdf`.*
