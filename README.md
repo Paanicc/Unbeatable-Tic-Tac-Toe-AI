@@ -1,4 +1,4 @@
-# ♟️ Unbeatable Tic-Tac-Toe AI
+# Unbeatable Tic-Tac-Toe AI
 
 This project features a C program that implements an unbeatable **Minimax** artificial intelligence agent for a modified $4 \times 3$ grid Tic-Tac-Toe game. 
 
